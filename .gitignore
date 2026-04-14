@@ -1,0 +1,7 @@
+.venv
+.vscode
+test.py
+build
+dist
+main.spec
+src/__pycache__
